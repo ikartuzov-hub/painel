@@ -105,6 +105,7 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
   <section class="blk wrap" id="seminarios"><h2 data-t="phone.seminars">Seminários</h2><div id="sems"></div></section>
   <section class="blk wrap" id="mobilidade"><h2 data-t="phone.mobility">Mobilidade</h2><div id="mob"></div></section>
   <section class="blk wrap" id="mudancas"><h2 data-t="phone.changes">O que mudou</h2><div id="chgs"></div></section>
+  <section class="blk wrap" id="arquivo"><h2 data-t="phone.archive">Arquivo</h2><div id="arq"></div></section>
   <section class="wrap"><div class="create card" id="create"></div></section>
 </main>
 <footer class="foot" id="foot"></footer>
@@ -159,8 +160,11 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
       (biz && s !== "closed" ? '<p class="note">' + esc(t("phone.ctaNote")) + "</p>" : "") + "</div></details>";
   }
   function list() {
-    var l = P.openPrograms(profile);
-    $("plist").innerHTML = l.length ? l.map(function (p) { return card(p); }).join("") : '<p class="empty">' + esc(t("phone.noneForProfile")) + "</p>";
+    var l = P.openPrograms(profile), rc = P.recentlyClosed(profile), ar = P.archived();
+    $("plist").innerHTML = (l.length ? l.map(function (p) { return card(p); }).join("") : '<p class="empty">' + esc(t("phone.noneForProfile")) + "</p>") +
+      rc.map(function (p) { return card(p); }).join("") +
+      (ar.length ? '<p class="note"><a href="#arquivo">' + esc(t("phone.archiveLink", { n: ar.length })) + " →</a></p>" : "");
+    $("arq").innerHTML = ar.length ? '<p class="muted">' + esc(t("phone.archiveLead")) + "</p>" + ar.map(function (p) { return card(p); }).join("") : '<p class="empty">—</p>';
   }
   function deadlines() {
     var l = P.nextDeadlines("todos");

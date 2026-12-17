@@ -120,7 +120,10 @@
   "createTitle": "Want this board in your office?",
   "createText": "A screen at reception, an A4 sheet for the counter or a widget on your website. Set up in one minute, free.",
   "create": "Create your board",
-  "about": "How it works"
+  "about": "How it works",
+  "archive": "Archive of closed programmes",
+  "archiveLead": "Programmes closed more than a week ago. Kept here for reference: what each call required and until when.",
+  "archiveLink": "Archive: {n} closed programmes"
  },
  "share": {
   "btn": "Send to a friend",

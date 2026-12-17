@@ -120,7 +120,10 @@
   "createTitle": "Quer este painel no seu escritório?",
   "createText": "Ecrã na receção, folha A4 para o balcão ou widget no seu site. Liga-se num minuto, grátis.",
   "create": "Criar o seu painel",
-  "about": "Como funciona"
+  "about": "Como funciona",
+  "archive": "Arquivo de programas encerrados",
+  "archiveLead": "Programas encerrados há mais de uma semana. Ficam aqui para consulta: o que pedia cada aviso e até quando.",
+  "archiveLink": "Arquivo: {n} programas encerrados"
  },
  "share": {
   "btn": "Enviar a um amigo",

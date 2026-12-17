@@ -120,7 +120,10 @@
   "createTitle": "Diese Tafel in Ihrem Büro?",
   "createText": "Bildschirm am Empfang, A4-Blatt für die Theke oder Widget auf Ihrer Website. In einer Minute eingerichtet, kostenlos.",
   "create": "Eigene Tafel erstellen",
-  "about": "So funktioniert es"
+  "about": "So funktioniert es",
+  "archive": "Archiv abgeschlossener Programme",
+  "archiveLead": "Programme, die vor mehr als einer Woche endeten. Zum Nachlesen: was jeder Aufruf verlangte und bis wann.",
+  "archiveLink": "Archiv: {n} abgeschlossene Programme"
  },
  "share": {
   "btn": "An Freunde senden",

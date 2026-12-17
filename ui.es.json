@@ -120,7 +120,10 @@
   "createTitle": "¿Quiere este panel en su oficina?",
   "createText": "Pantalla en la recepción, hoja A4 para el mostrador o widget en su web. Se configura en un minuto, gratis.",
   "create": "Crear su panel",
-  "about": "Cómo funciona"
+  "about": "Cómo funciona",
+  "archive": "Archivo de programas cerrados",
+  "archiveLead": "Programas cerrados hace más de una semana. Quedan aquí como referencia: qué pedía cada convocatoria y hasta cuándo.",
+  "archiveLink": "Archivo: {n} programas cerrados"
  },
  "share": {
   "btn": "Enviar a un amigo",

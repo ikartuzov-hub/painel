@@ -162,6 +162,14 @@
     return openPrograms(prof).filter(function (p) { return p.deadline && daysTo(p.deadline) <= days; });
   }
   function nextDeadlines(prof) { return openPrograms(prof).filter(function (p) { return p.deadline; }); }
+  function closedAt(p) { return p.changed || p.deadline || p.verified; }
+  function recentlyClosed(prof) {
+    return byProfile(DATA.programs, prof).filter(function (p) { return status(p) === "closed" && daysTo(closedAt(p)) >= -7; });
+  }
+  function archived() {
+    return DATA.programs.filter(function (p) { return status(p) === "closed" && daysTo(closedAt(p)) < -7; })
+      .sort(function (a, b) { return daysTo(closedAt(b)) - daysTo(closedAt(a)); });
+  }
   function changes() {
     return DATA.programs.filter(function (p) {
       return p.lastStatus && p.lastStatus !== p.status && (!p.changed || daysTo(p.changed) >= -7);
@@ -372,7 +380,7 @@
     get lang() { return lang; }, get theme() { return theme; }, store: store,
     t: t, tp: tp, esc: esc, slug: slug, loadAll: loadAll, getJSON: getJSON, base: base,
     daysTo: daysTo, fmtDate: fmtDate, fmtDay: fmtDay, status: status, flapText: flapText,
-    byProfile: byProfile, openPrograms: openPrograms, closingSoon: closingSoon, nextDeadlines: nextDeadlines,
+    byProfile: byProfile, openPrograms: openPrograms, recentlyClosed: recentlyClosed, archived: archived, closingSoon: closingSoon, nextDeadlines: nextDeadlines,
     changes: changes, seminarsAhead: seminarsAhead, seminarWhen: seminarWhen,
     hubLink: hubLink, hubHome: hubHome, langPath: langPath, siteUrl: siteUrl, phoneUrl: phoneUrl, tag: tag,
     flap: flap, odometer: odometer, ring: ring, mapSVG: mapSVG, drawMap: drawMap, qrSVG: qrSVG, share: share,
