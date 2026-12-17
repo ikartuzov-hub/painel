@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="tokens.css">
-<link rel="stylesheet" href="painel.css?v=20261217">
+<link rel="stylesheet" href="painel.css?v=20261217b">
 <style>
 .hero{padding-top:28px;padding-bottom:8px}
 .kick{font:700 13px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
@@ -105,13 +105,14 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
   <section class="blk wrap" id="seminarios"><h2 data-t="phone.seminars">Seminários</h2><div id="sems"></div></section>
   <section class="blk wrap" id="mobilidade"><h2 data-t="phone.mobility">Mobilidade</h2><div id="mob"></div></section>
   <section class="blk wrap" id="mudancas"><h2 data-t="phone.changes">O que mudou</h2><div id="chgs"></div></section>
-  <section class="blk wrap" id="arquivo"><h2 data-t="phone.archive">Arquivo</h2><div id="arq"></div></section>
+  <section class="blk wrap" id="arquivo"><details id="arqd" class="arqd"><summary><h2><span data-t="phone.archive">Arquivo</span> <span id="arqn" class="muted"></span> <span class="arqi" aria-hidden="true">▸</span></h2></summary><div id="arq"></div></details></section>
+  <style>.arqd>summary{list-style:none;cursor:pointer}.arqd>summary::-webkit-details-marker{display:none}.arqd>summary h2{display:inline-flex;gap:8px;align-items:baseline}.arqd .arqi{transition:transform .2s;display:inline-block}.arqd[open] .arqi{transform:rotate(90deg)}</style>
   <section class="wrap"><div class="create card" id="create"></div></section>
 </main>
 <footer class="foot" id="foot"></footer>
 <script src="registry.js"></script>
 <script src="assets/qr.js"></script>
-<script src="painel.js?v=20261217"></script>
+<script src="painel.js?v=20261217b"></script>
 <script>
 (function () {
   var P = window.Painel, t = P.t, esc = P.esc, SUB = P.SUB;
@@ -164,6 +165,8 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
     $("plist").innerHTML = (l.length ? l.map(function (p) { return card(p); }).join("") : '<p class="empty">' + esc(t("phone.noneForProfile")) + "</p>") +
       rc.map(function (p) { return card(p); }).join("") +
       (ar.length ? '<p class="note"><a href="#arquivo">' + esc(t("phone.archiveLink", { n: ar.length })) + " →</a></p>" : "");
+    $("arqn").textContent = ar.length ? "(" + ar.length + ")" : "";
+    $("arquivo").style.display = ar.length ? "" : "none";
     $("arq").innerHTML = ar.length ? '<p class="muted">' + esc(t("phone.archiveLead")) + "</p>" + ar.map(function (p) { return card(p); }).join("") : '<p class="empty">—</p>';
   }
   function deadlines() {
@@ -221,7 +224,9 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
       var sp = P.store.get("painel.profile"); if (P.PROFILES.indexOf(sp) >= 0) profile = sp;
     }
     P.topbar($("top"));
-    texts(); hero(); chips(); list(); deadlines(); seminars(); mobility(); changes(); create();
+    function openArq() { if (location.hash === "#arquivo") { $("arqd").open = true; } }
+    window.addEventListener("hashchange", openArq);
+    texts(); hero(); chips(); list(); openArq(); deadlines(); seminars(); mobility(); changes(); create();
     P.footer($("foot"));
     if (location.hash) { var d = document.querySelector(location.hash); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
     document.documentElement.setAttribute("data-ready", "1");

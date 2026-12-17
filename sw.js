@@ -1,5 +1,5 @@
 /* Painel de Apoios — offline: shell cache-first, data network-first (last good copy kept). */
-var V = "painel-v20261217";
+var V = "painel-v20261217b";
 var SHELL = ["./", "kiosk.html", "embed.html", "print.html", "tokens.css", "painel.css", "painel.js", "registry.js",
   "assets/qr.js", "painel-icon.svg", "icon.svg", "ui.pt.json", "ui.en.json", "ui.ru.json", "ui.es.json", "ui.de.json",
   "data/programs.json", "data/seminars.json", "data/meta.json"];
