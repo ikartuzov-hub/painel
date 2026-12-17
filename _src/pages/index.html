@@ -19,7 +19,7 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="tokens.css">
-<link rel="stylesheet" href="painel.css?v=20261217b">
+<link rel="stylesheet" href="painel.css?v=20261217c">
 <style>
 .hero{padding-top:28px;padding-bottom:8px}
 .kick{font:700 13px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
@@ -112,7 +112,7 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
 <footer class="foot" id="foot"></footer>
 <script src="registry.js"></script>
 <script src="assets/qr.js"></script>
-<script src="painel.js?v=20261217b"></script>
+<script src="painel.js?v=20261217c"></script>
 <script>
 (function () {
   var P = window.Painel, t = P.t, esc = P.esc, SUB = P.SUB;
@@ -164,7 +164,7 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
     var l = P.openPrograms(profile), rc = P.recentlyClosed(profile), ar = P.archived();
     $("plist").innerHTML = (l.length ? l.map(function (p) { return card(p); }).join("") : '<p class="empty">' + esc(t("phone.noneForProfile")) + "</p>") +
       rc.map(function (p) { return card(p); }).join("") +
-      (ar.length ? '<p class="note"><a href="#arquivo">' + esc(t("phone.archiveLink", { n: ar.length })) + " →</a></p>" : "");
+      (ar.length ? '<p class="note"><a href="#arquivo" data-arq="1">' + esc(t("phone.archiveLink", { n: ar.length })) + " →</a></p>" : "");
     $("arqn").textContent = ar.length ? "(" + ar.length + ")" : "";
     $("arquivo").style.display = ar.length ? "" : "none";
     $("arq").innerHTML = ar.length ? '<p class="muted">' + esc(t("phone.archiveLead")) + "</p>" + ar.map(function (p) { return card(p); }).join("") : '<p class="empty">—</p>';
@@ -226,6 +226,10 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
     P.topbar($("top"));
     function openArq() { if (location.hash === "#arquivo") { $("arqd").open = true; } }
     window.addEventListener("hashchange", openArq);
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-arq]"); if (!a) return;
+      e.preventDefault(); $("arqd").open = true; $("arquivo").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
     texts(); hero(); chips(); list(); openArq(); deadlines(); seminars(); mobility(); changes(); create();
     P.footer($("foot"));
     if (location.hash) { var d = document.querySelector(location.hash); if (d && d.tagName === "DETAILS") { d.open = true; d.scrollIntoView(); } }
