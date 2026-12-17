@@ -1,7 +1,38 @@
 {
  "_about": "Publicly visible layer of the SeedWave subsidy sensor (Notion «Мониторинг субсидий Мадейры»). Only confidence level 1 (aviso, law, official portal). Announcements without an aviso (contour B: 'awaiting opening') are never exported. The internal 'Условия' field is never exported; 'desc' is a short public summary written only from the official source.",
- "snapshot": "2026-12-14",
+ "snapshot": "2026-12-17",
  "programs": [
+  {
+   "id": "m2030-2026-40",
+   "name": "Madeira 2030 · Base Territorial 2030 (Aviso M2030-2026-40): investimento de micro e pequenas empresas, 25 000–300 000 €",
+   "short": "BASE TERRITORIAL 2030",
+   "level": "regional",
+   "audience": [
+    "pme",
+    "empresas"
+   ],
+   "profiles": [
+    "micro",
+    "horeca",
+    "digital"
+   ],
+   "status": "open",
+   "lastStatus": "open",
+   "deadline": "2027-02-19",
+   "deadlineTime": "17:00",
+   "verified": "2026-12-17",
+   "source": "https://ide.madeira.gov.pt/files/Aviso%20M2030-2026-40_Base_Territorial.pdf",
+   "sourceName": "IDE, IP-RAM · Madeira 2030",
+   "mobility": false,
+   "changed": "2026-12-14",
+   "desc": {
+    "pt": "Subvenção não reembolsável para projetos de criação, expansão ou modernização de micro e pequenas empresas da Região, com contabilidade organizada. Investimento elegível entre 25 000 € e 300 000 €: máquinas e equipamentos, informática e software, estudos e projetos, obras ligadas ao investimento (até 60%). Taxa base de 50%, mais 10 pontos em Porto Moniz, São Vicente, Santana e Porto Santo. Uma candidatura por empresa, no Balcão dos Fundos, de 14.12.2026 a 19.02.2027 às 17h00; despesas anteriores à candidatura não contam. O aviso pode encerrar mais cedo, com pré-aviso de 5 dias úteis.",
+    "en": "Non-repayable grant for projects that create, expand or modernise micro and small companies in the Region with organised accounts. Eligible investment from €25,000 to €300,000: machinery and equipment, IT and software, studies and projects, works linked to the investment (up to 60%). Base rate 50%, plus 10 points in Porto Moniz, São Vicente, Santana and Porto Santo. One application per company, via Balcão dos Fundos, from 14.12.2026 to 19.02.2027 at 17:00; costs incurred before applying do not count. The call may close earlier, with 5 working days' notice.",
+    "ru": "Безвозвратная субсидия на создание, расширение или модернизацию микро- и малых предприятий региона с бухгалтерским учётом. Инвестиции от 25 000 до 300 000 €: оборудование, техника и ПО, исследования и проекты, работы под инвестицию (до 60%). Базовая ставка 50%, плюс 10 пунктов в Порту-Монише, Сан-Висенти, Сантане и Порту-Санту. Одна заявка на компанию через Balcão dos Fundos, с 14.12.2026 по 19.02.2027 до 17:00; расходы до подачи заявки не засчитываются. Приём может закрыться раньше, с предупреждением за 5 рабочих дней.",
+    "es": "Subvención no reembolsable para crear, ampliar o modernizar micro y pequeñas empresas de la Región con contabilidad organizada. Inversión elegible de 25 000 € a 300 000 €: maquinaria y equipos, informática y software, estudios y proyectos, obras ligadas a la inversión (hasta el 60%). Tasa base del 50%, más 10 puntos en Porto Moniz, São Vicente, Santana y Porto Santo. Una candidatura por empresa, en el Balcão dos Fundos, del 14.12.2026 al 19.02.2027 a las 17:00; los gastos anteriores a la candidatura no cuentan. El aviso puede cerrarse antes, con 5 días hábiles de preaviso.",
+    "de": "Nicht rückzahlbarer Zuschuss für Gründung, Ausbau oder Modernisierung von Kleinst- und Kleinunternehmen der Region mit ordnungsgemäßer Buchführung. Förderfähige Investition 25 000 € bis 300 000 €: Maschinen und Ausrüstung, IT und Software, Studien und Planung, Bauarbeiten für die Investition (bis 60 %). Basissatz 50 %, plus 10 Punkte in Porto Moniz, São Vicente, Santana und Porto Santo. Ein Antrag pro Unternehmen über den Balcão dos Fundos, vom 14.12.2026 bis 19.02.2027, 17:00 Uhr; Ausgaben vor Antragstellung zählen nicht. Die Frist kann mit 5 Werktagen Vorlauf früher enden."
+   }
+  },
   {
    "id": "m2030-2026-38",
    "name": "Madeira 2030 · Funcionamento 2030 – Outros custos de funcionamento (Aviso M2030-2026-38): rendas, energia, água, Segurança Social e contabilidade",
