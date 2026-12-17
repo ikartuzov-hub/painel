@@ -130,6 +130,7 @@
   function status(p) {
     if (p.status === "closed") return "closed";
     if (p.status === "unverified") return "unv";
+    if (p.extension && p.extension.until && daysTo(p.extension.until) >= 0) return "ext";
     if (p.deadline) {
       var d = daysTo(p.deadline);
       if (d < 0) return "closed";
@@ -153,14 +154,15 @@
   function openPrograms(prof) {
     return byProfile(DATA.programs, prof).filter(function (p) { return status(p) !== "closed"; })
       .sort(function (a, b) {
-        var da = a.deadline ? daysTo(a.deadline) : 9999, db = b.deadline ? daysTo(b.deadline) : 9999;
+        var da = a.deadline ? daysTo(dueDate(a)) : 9999, db = b.deadline ? daysTo(dueDate(b)) : 9999;
         return da - db;
       });
   }
   function closingSoon(prof, days) {
     days = days || 14;
-    return openPrograms(prof).filter(function (p) { return p.deadline && daysTo(p.deadline) <= days; });
+    return openPrograms(prof).filter(function (p) { return p.deadline && daysTo(dueDate(p)) <= days; });
   }
+  function dueDate(p) { return status(p) === "ext" ? p.extension.until : p.deadline; }
   function nextDeadlines(prof) { return openPrograms(prof).filter(function (p) { return p.deadline; }); }
   function closedAt(p) { return p.changed || p.deadline || p.verified; }
   function recentlyClosed(prof) {
@@ -380,7 +382,7 @@
     get lang() { return lang; }, get theme() { return theme; }, store: store,
     t: t, tp: tp, esc: esc, slug: slug, loadAll: loadAll, getJSON: getJSON, base: base,
     daysTo: daysTo, fmtDate: fmtDate, fmtDay: fmtDay, status: status, flapText: flapText,
-    byProfile: byProfile, openPrograms: openPrograms, recentlyClosed: recentlyClosed, archived: archived, closingSoon: closingSoon, nextDeadlines: nextDeadlines,
+    byProfile: byProfile, openPrograms: openPrograms, dueDate: dueDate, recentlyClosed: recentlyClosed, archived: archived, closingSoon: closingSoon, nextDeadlines: nextDeadlines,
     changes: changes, seminarsAhead: seminarsAhead, seminarWhen: seminarWhen,
     hubLink: hubLink, hubHome: hubHome, langPath: langPath, siteUrl: siteUrl, phoneUrl: phoneUrl, tag: tag,
     flap: flap, odometer: odometer, ring: ring, mapSVG: mapSVG, drawMap: drawMap, qrSVG: qrSVG, share: share,

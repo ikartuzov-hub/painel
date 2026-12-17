@@ -19,14 +19,16 @@
   "tomorrow": "ENDET MORGEN",
   "new": "NEUER AUFRUF",
   "unv": "NICHT GEPRÜFT",
-  "closed": "GESCHLOSSEN"
+  "closed": "GESCHLOSSEN",
+  "ext": "VERLÄNGERT BIS 31.12.2027*"
  },
  "status": {
   "open": "Offen",
   "soon": "Endet bald",
   "new": "Neuer Aufruf",
   "unv": "Nicht prüfbar",
-  "closed": "Geschlossen"
+  "closed": "Geschlossen",
+  "ext": "Verlängerung läuft"
  },
  "verified": "Geprüft am {d}",
  "unit": {
@@ -215,5 +217,6 @@
   "cta": "Eigene Tafel erstellen",
   "see": "Tafel ansehen"
  },
- "disclaimer": "Informative Übersicht, keine Beratung. Es gelten die Bedingungen im offiziellen Text des jeweiligen Aufrufs."
+ "disclaimer": "Informative Übersicht, keine Beratung. Es gelten die Bedingungen im offiziellen Text des jeweiligen Aufrufs.",
+ "deadlineExt": "Frist: {d} → {n} (Veröffentlichung im Diário da República ausstehend)"
 }

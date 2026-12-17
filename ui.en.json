@@ -19,14 +19,16 @@
   "tomorrow": "CLOSES TOMORROW",
   "new": "NEW CALL",
   "unv": "NOT VERIFIED",
-  "closed": "CLOSED"
+  "closed": "CLOSED",
+  "ext": "EXTENDED TO 31.12.2027*"
  },
  "status": {
   "open": "Open",
   "soon": "Closing soon",
   "new": "New call",
   "unv": "Could not be verified",
-  "closed": "Closed"
+  "closed": "Closed",
+  "ext": "Extension pending"
  },
  "verified": "Verified on {d}",
  "unit": {
@@ -215,5 +217,6 @@
   "cta": "Create your board",
   "see": "See the board"
  },
- "disclaimer": "Information summary, not consultancy. The conditions that apply are those in the official text of each call."
+ "disclaimer": "Information summary, not consultancy. The conditions that apply are those in the official text of each call.",
+ "deadlineExt": "Deadline: {d} → {n} (awaiting Diário da República)"
 }

@@ -19,14 +19,16 @@
   "tomorrow": "FECHA AMANHÃ",
   "new": "NOVO AVISO",
   "unv": "NÃO VERIFICADO",
-  "closed": "FECHADO"
+  "closed": "FECHADO",
+  "ext": "PRORROGADO ATÉ 31.12.2027*"
  },
  "status": {
   "open": "Aberto",
   "soon": "Fecha em breve",
   "new": "Novo aviso",
   "unv": "Não foi possível verificar",
-  "closed": "Fechado"
+  "closed": "Fechado",
+  "ext": "Prorrogação em curso"
  },
  "verified": "Verificado em {d}",
  "unit": {
@@ -215,5 +217,6 @@
   "cta": "Criar o seu painel",
   "see": "Ver o painel"
  },
- "disclaimer": "Resumo informativo, não é consultoria. As condições que contam são as do texto oficial de cada aviso."
+ "disclaimer": "Resumo informativo, não é consultoria. As condições que contam são as do texto oficial de cada aviso.",
+ "deadlineExt": "Prazo: {d} → {n} (aguarda Diário da República)"
 }

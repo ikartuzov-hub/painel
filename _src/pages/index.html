@@ -152,7 +152,7 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
     return '<details class="pc" id="' + p.id + '"><summary><div class="top"><span class="chip st-' + s + '">' + esc(s === "soon" ? P.flapText(p) : t("status." + s)) +
       '</span><span class="more"><span class="o">' + esc(t("phone.more")) + '</span><span class="c">' + esc(t("phone.less")) + "</span></span></div>" +
       '<div class="nm">' + esc(p.name) + '</div><div class="mt">' + esc(P.levelLabel(p)) + " · " + esc(P.audLabel(p)) + " · " +
-      (p.deadline ? "<b>" + esc(t("deadline", { d: P.fmtDate(p.deadline) })) + "</b>" : esc(t("noDeadline"))) + "<br>" + esc(P.stamp(p)) + "</div></summary>" +
+      (s === "ext" ? "<b>" + esc(t("deadlineExt", { d: P.fmtDate(p.deadline), n: P.fmtDate(p.extension.until) })) + "</b>" : p.deadline ? "<b>" + esc(t("deadline", { d: P.fmtDate(p.deadline) })) + "</b>" : esc(t("noDeadline"))) + "<br>" + esc(P.stamp(p)) + "</div></summary>" +
       '<div class="body"><p>' + esc(P.descOf(p)) + '</p><p class="src">' + esc(t("source", { s: p.sourceName })) + ' — <a href="' + esc(p.source) +
       '" target="_blank" rel="noopener">' + esc(t("phone.readSource")) + "</a></p>" +
       '<div class="acts">' + (biz && s !== "closed" ? '<a class="btn" href="' + esc(P.hubLink(P.REG.bridges.checker)) + '">' + esc(t("phone.cta")) + "</a>" : "") +
@@ -169,8 +169,8 @@ details.pc[open]{border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}
   function deadlines() {
     var l = P.nextDeadlines("todos");
     $("dls").innerHTML = l.length ? l.map(function (p) {
-      var d = P.daysTo(p.deadline);
-      return '<div class="dl card">' + P.ring(d, d <= 14 ? 14 : 120) + "<div><b>" + esc(p.name) + "</b><span>" + esc(t("deadline", { d: P.fmtDate(p.deadline) })) +
+      var ext = P.status(p) === "ext", d = P.daysTo(P.dueDate(p));
+      return '<div class="dl card">' + P.ring(d, d <= 14 ? 14 : (d > 120 ? 400 : 120)) + "<div><b>" + esc(p.name) + "</b><span>" + esc(ext ? t("deadlineExt", { d: P.fmtDate(p.deadline), n: P.fmtDate(p.extension.until) }) : t("deadline", { d: P.fmtDate(p.deadline) })) +
         (p.deadlineTime ? ", " + esc(p.deadlineTime) : "") + " · " + esc(p.sourceName) + "</span></div></div>";
     }).join("") : '<p class="empty">' + esc(t("k.s2none")) + "</p>";
   }

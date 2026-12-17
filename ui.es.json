@@ -19,14 +19,16 @@
   "tomorrow": "CIERRA MAÑANA",
   "new": "NUEVA CONVOCATORIA",
   "unv": "NO VERIFICADO",
-  "closed": "CERRADO"
+  "closed": "CERRADO",
+  "ext": "PRORROGADO HASTA 31.12.2027*"
  },
  "status": {
   "open": "Abierto",
   "soon": "Cierra pronto",
   "new": "Nueva convocatoria",
   "unv": "No se pudo verificar",
-  "closed": "Cerrado"
+  "closed": "Cerrado",
+  "ext": "Prórroga en curso"
  },
  "verified": "Verificado el {d}",
  "unit": {
@@ -215,5 +217,6 @@
   "cta": "Crear su panel",
   "see": "Ver el panel"
  },
- "disclaimer": "Resumen informativo, no es asesoría. Las condiciones válidas son las del texto oficial de cada convocatoria."
+ "disclaimer": "Resumen informativo, no es asesoría. Las condiciones válidas son las del texto oficial de cada convocatoria.",
+ "deadlineExt": "Plazo: {d} → {n} (pendiente del Diário da República)"
 }

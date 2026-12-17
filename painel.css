@@ -46,14 +46,14 @@ a{color:inherit}
 .flap .fch{display:block;transform-origin:50% 50%;backface-visibility:hidden;color:inherit!important;font-size:1em!important}
 .fc.f .fch{animation:flipIn .085s ease-out}
 @keyframes flipIn{from{transform:rotateX(-88deg);opacity:.35}to{transform:none;opacity:1}}
-.st-open .fc{color:var(--st-open)} .st-soon .fc{color:var(--st-soon)} .st-new .fc{color:var(--st-new)}
+.st-open .fc{color:var(--st-open)} .st-soon .fc{color:var(--st-soon)} .st-new .fc{color:var(--st-new)} .st-ext .fc{color:var(--st-open)}
 .st-unv .fc{color:var(--st-unv)} .st-closed .fc{color:var(--st-closed)}
 
 /* status chip (word always present — colour is never the only carrier) */
 .chip{display:inline-flex;align-items:center;gap:6px;font:700 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;
   padding:6px 9px;border-radius:999px;background:var(--flap);color:var(--flap-ink);white-space:nowrap}
 .chip::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-.chip.st-open{color:var(--st-open)} .chip.st-soon{color:var(--st-soon)} .chip.st-new{color:var(--st-new)}
+.chip.st-open{color:var(--st-open)} .chip.st-soon{color:var(--st-soon)} .chip.st-new{color:var(--st-new)} .chip.st-ext{color:var(--st-open)}
 .chip.st-unv{color:var(--st-unv)} .chip.st-closed{color:#AEB8C9}
 
 /* ---------- odometer ---------- */
