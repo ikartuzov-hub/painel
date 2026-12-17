@@ -96,7 +96,7 @@
   "board": "Partidas",
   "boardStatus": "REEMBOLSO SSM",
   "ssmTitle": "Continuidade Territorial (ex-Subsídio Social de Mobilidade)",
-  "ssmText": "Os residentes na Madeira recuperam parte do custo das viagens entre a ilha e o Continente ou os Açores. Numa viagem de ida e volta pagam no máximo {c} € ({s} € para estudantes); só ida — metade. Desde 6 de junho de 2026 (Lei n.º 23/2026) deixou de existir o teto de 400 € do custo elegível.",
+  "ssmText": "Os residentes na Madeira recuperam parte do custo das viagens entre a ilha e o Continente ou os Açores. Em cada pedido fica a seu cargo {c} € ({s} € para estudantes) — também num bilhete só de ida, por isso ida e volta num único bilhete sai mais barato. Desde 6 de junho de 2026 (Lei n.º 23/2026) deixou de existir o teto de 400 € do custo elegível.",
   "ssmSource": "Verificado a {d} — Lei n.º 23/2026 e gov.pt; passos no guia Damos o Caminho.",
   "ssmSteps": "Como pedir em 5 passos",
   "ev": "Veículos elétricos"

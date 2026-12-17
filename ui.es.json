@@ -96,7 +96,7 @@
   "board": "Salidas",
   "boardStatus": "REEMBOLSO SSM",
   "ssmTitle": "Continuidad Territorial (antes Subsidio Social de Movilidad)",
-  "ssmText": "Los residentes en Madeira recuperan parte del coste de los vuelos entre la isla y el Continente o las Azores. En ida y vuelta pagan como máximo {c} € ({s} € estudiantes); solo ida, la mitad. Desde el 6 de junio de 2026 (Ley 23/2026) ya no rige el tope de 400 € del coste elegible.",
+  "ssmText": "Los residentes en Madeira recuperan parte del coste de los vuelos entre la isla y el Continente o las Azores. En cada solicitud pagan {c} € ({s} € estudiantes), también con un billete solo de ida, así que ida y vuelta en un solo billete sale más barato. Desde el 6 de junio de 2026 (Ley 23/2026) ya no rige el tope de 400 € del coste elegible.",
   "ssmSource": "Verificado el {d} — Ley 23/2026 y gov.pt; pasos en la guía Damos o Caminho.",
   "ssmSteps": "Cómo solicitarlo en 5 pasos",
   "ev": "Vehículos eléctricos"

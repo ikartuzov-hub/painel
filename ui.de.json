@@ -96,7 +96,7 @@
   "board": "Abflüge",
   "boardStatus": "SSM-ERSTATTUNG",
   "ssmTitle": "Territoriale Kontinuität (früher Mobilitätszuschuss SSM)",
-  "ssmText": "Einwohner Madeiras erhalten einen Teil der Flugkosten zwischen der Insel und dem Festland oder den Azoren zurück. Hin und zurück zahlen sie höchstens {c} € ({s} € für Studierende), einfache Strecke die Hälfte. Seit 6. Juni 2026 (Gesetz 23/2026) gilt die Obergrenze von 400 € für den förderfähigen Preis nicht mehr.",
+  "ssmText": "Einwohner Madeiras erhalten einen Teil der Flugkosten zwischen der Insel und dem Festland oder den Azoren zurück. Pro Antrag zahlen sie {c} € selbst ({s} € für Studierende) — auch bei einem einfachen Ticket, daher ist Hin und zurück in einem Ticket günstiger. Seit 6. Juni 2026 (Gesetz 23/2026) gilt die Obergrenze von 400 € für den förderfähigen Preis nicht mehr.",
   "ssmSource": "Geprüft am {d} — Gesetz 23/2026 und gov.pt; Schritte im Ratgeber Damos o Caminho.",
   "ssmSteps": "So beantragen Sie in 5 Schritten",
   "ev": "Elektrofahrzeuge"
