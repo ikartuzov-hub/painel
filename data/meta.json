@@ -1,33 +1,36 @@
 {
-  "version": "2026-12-14T12:30",
-  "exported": "2026-12-14T12:30:00+00:00",
-  "sources": {
-    "programs": {
-      "lastCheck": "2026-12-14",
-      "feeds": [
-        "IDR",
-        "Madeira 2030",
-        "IDE, IP-RAM",
-        "Fundo Ambiental",
-        "Portal das Finanças",
-        "SDM",
-        "IEM, IP-RAM",
-        "IHRU"
-      ]
-    },
-    "seminars": {
-      "lastCheck": "2026-10-10",
-      "feeds": [
-        "IAPMEI",
-        "ANI",
-        "AD&C"
-      ]
-    }
+ "version": "2026-12-17T22:10",
+ "exported": "2026-12-17T22:10:00+00:00",
+ "sources": {
+  "programs": {
+   "lastCheck": "2026-12-17",
+   "feeds": [
+    "IDR",
+    "Madeira 2030",
+    "IDE, IP-RAM",
+    "Fundo Ambiental",
+    "Portal das Finanças",
+    "SDM",
+    "IEM, IP-RAM",
+    "IHRU"
+   ]
   },
-  "ssm": {
-    "copay": 79,
-    "copayStudent": 59,
-    "source": "ajuda.seedwave.pt/subsidio/dinheiro/",
-    "sourceDate": "2026-09-25"
+  "seminars": {
+   "lastCheck": "2026-12-17",
+   "feeds": [
+    "ACIF-CCIM",
+    "IAPMEI",
+    "ANI",
+    "AD&C"
+   ]
   }
+ },
+ "ssm": {
+  "copay": 79,
+  "copayStudent": 59,
+  "source": "ajuda.seedwave.pt/subsidio/dinheiro/",
+  "sourceDate": "2026-12-17",
+  "law": "Lei n.º 23/2026, de 1 de junho (em vigor desde 06.06.2026)",
+  "lawUrl": "https://www.gov.pt/servicos/pedir-o-subsidio-social-de-mobilidade"
+ }
 }

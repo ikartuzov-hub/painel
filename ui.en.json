@@ -95,9 +95,9 @@
  "mob": {
   "board": "Departures",
   "boardStatus": "SSM REFUND",
-  "ssmTitle": "Social Mobility Subsidy (SSM)",
-  "ssmText": "Madeira residents get back part of the cost of flights between the island and the mainland or the Azores. On each claim you pay a co-payment of €{c} (€{s} for students).",
-  "ssmSource": "Figures from the Damos o Caminho guide, updated {d}.",
+  "ssmTitle": "Territorial Continuity (formerly Social Mobility Subsidy)",
+  "ssmText": "Madeira residents recover part of the cost of flights between the island and the Mainland or the Azores. A return trip costs them at most €{c} (€{s} for students); one way — half. Since 6 June 2026 (Law 23/2026) the €400 cap on the eligible fare no longer applies.",
+  "ssmSource": "Checked on {d} — Law 23/2026 and gov.pt; steps in the Damos o Caminho guide.",
   "ssmSteps": "How to claim in 5 steps",
   "ev": "Electric vehicles"
  },
