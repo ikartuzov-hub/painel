@@ -31,6 +31,13 @@
     "ru": "Безвозвратная субсидия на создание, расширение или модернизацию микро- и малых предприятий региона с бухгалтерским учётом. Инвестиции от 25 000 до 300 000 €: оборудование, техника и ПО, исследования и проекты, работы под инвестицию (до 60%). Базовая ставка 50%, плюс 10 пунктов в Порту-Монише, Сан-Висенти, Сантане и Порту-Санту. Одна заявка на компанию через Balcão dos Fundos, с 14.12.2026 по 19.02.2027 до 17:00; расходы до подачи заявки не засчитываются. Приём может закрыться раньше, с предупреждением за 5 рабочих дней.",
     "es": "Subvención no reembolsable para crear, ampliar o modernizar micro y pequeñas empresas de la Región con contabilidad organizada. Inversión elegible de 25 000 € a 300 000 €: maquinaria y equipos, informática y software, estudios y proyectos, obras ligadas a la inversión (hasta el 60%). Tasa base del 50%, más 10 puntos en Porto Moniz, São Vicente, Santana y Porto Santo. Una candidatura por empresa, en el Balcão dos Fundos, del 14.12.2026 al 19.02.2027 a las 17:00; los gastos anteriores a la candidatura no cuentan. El aviso puede cerrarse antes, con 5 días hábiles de preaviso.",
     "de": "Nicht rückzahlbarer Zuschuss für Gründung, Ausbau oder Modernisierung von Kleinst- und Kleinunternehmen der Region mit ordnungsgemäßer Buchführung. Förderfähige Investition 25 000 € bis 300 000 €: Maschinen und Ausrüstung, IT und Software, Studien und Planung, Bauarbeiten für die Investition (bis 60 %). Basissatz 50 %, plus 10 Punkte in Porto Moniz, São Vicente, Santana und Porto Santo. Ein Antrag pro Unternehmen über den Balcão dos Fundos, vom 14.12.2026 bis 19.02.2027, 17:00 Uhr; Ausgaben vor Antragstellung zählen nicht. Die Frist kann mit 5 Werktagen Vorlauf früher enden."
+   },
+   "title": {
+    "pt": "Base Territorial 2030 — investimento de micro e pequenas empresas",
+    "en": "Base Territorial 2030 — investment by micro and small companies",
+    "es": "Base Territorial 2030 — inversión de micro y pequeñas empresas",
+    "ru": "Base Territorial 2030 — инвестиции микро- и малых предприятий",
+    "de": "Base Territorial 2030 — Investitionen von Kleinst- und Kleinunternehmen"
    }
   },
   {
@@ -204,6 +211,13 @@
     "until": "2027-12-31",
     "pending": "Diário da República",
     "approved": "2026-11-19"
+   },
+   "title": {
+    "pt": "Zona Franca da Madeira — IRC 5%, licenciamento",
+    "en": "Madeira Free Trade Zone — 5% corporate tax, licensing",
+    "es": "Zona Franca de Madeira — IRC 5%, licencia",
+    "ru": "Zona Franca Мадейры — налог 5%, лицензия",
+    "de": "Freihandelszone Madeira — 5 % Körperschaftsteuer, Lizenz"
    }
   },
   {
