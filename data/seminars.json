@@ -1,7 +1,23 @@
 {
  "_about": "Public layer of the SeedWave seminar radar (Notion «📡 Радар семинаров»). All topics, no filter. Internal fields (priority, own registration status, notes) are never exported.",
- "snapshot": "2026-12-17",
+ "snapshot": "2026-12-18",
  "seminars": [
+  {
+   "id": "neuroenhance-exoenhance-2027-01-14",
+   "name": "NeuroEnhance × ExoEnhance — Human Enhancement in the context of work (webinar)",
+   "org": "NEUROENHANCE × ExoEnhance · Universität Freiburg",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "time": "08:30",
+   "format": "online",
+   "place": "Online (Zoom)",
+   "lang": "EN",
+   "topics": [
+    "digital"
+   ],
+   "url": "https://responsible-ai.org/project/neuroenhance/",
+   "register": "https://responsible-ai.org/project/neuroenhance/"
+  },
   {
    "id": "acif-ia-posto-trabalho-2",
    "name": "IA no Posto de Trabalho II",
