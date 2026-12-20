@@ -1,7 +1,23 @@
 {
  "_about": "Public layer of the SeedWave seminar radar (Notion «📡 Радар семинаров»). All topics, no filter. Internal fields (priority, own registration status, notes) are never exported.",
- "snapshot": "2026-12-18",
+ "snapshot": "2026-12-20",
  "seminars": [
+  {
+   "id": "neurofounders-ethics-neurotech-2027-01-11",
+   "name": "Neurofounders — The Ethics of Neurotech: Governing the Future of the Brain (webinar)",
+   "org": "Neurofounders",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "time": "18:00",
+   "format": "online",
+   "place": "Online (Zoom)",
+   "lang": "EN",
+   "topics": [
+    "digital"
+   ],
+   "url": "https://www.linkedin.com/events/theethicsofneurotech-governingt7537163585580630016/",
+   "register": "https://luma.com/bw560yh6"
+  },
   {
    "id": "neuroenhance-exoenhance-2027-01-14",
    "name": "NeuroEnhance × ExoEnhance — Human Enhancement in the context of work (webinar)",

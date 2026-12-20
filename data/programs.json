@@ -1,6 +1,6 @@
 {
  "_about": "Publicly visible layer of the SeedWave subsidy sensor (Notion «Мониторинг субсидий Мадейры»). Only confidence level 1 (aviso, law, official portal). Announcements without an aviso (contour B: 'awaiting opening') are never exported. The internal 'Условия' field is never exported; 'desc' is a short public summary written only from the official source.",
- "snapshot": "2026-12-17",
+ "snapshot": "2026-12-20",
  "programs": [
   {
    "id": "m2030-2026-40",
@@ -20,7 +20,7 @@
    "lastStatus": "open",
    "deadline": "2027-02-19",
    "deadlineTime": "17:00",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "source": "https://ide.madeira.gov.pt/files/Aviso%20M2030-2026-40_Base_Territorial.pdf",
    "sourceName": "IDE, IP-RAM · Madeira 2030",
    "mobility": false,
@@ -196,7 +196,7 @@
    "status": "open",
    "lastStatus": "open",
    "deadline": "2026-12-31",
-   "verified": "2026-12-17",
+   "verified": "2026-12-20",
    "source": "https://www.ibc-madeira.com/pt/tax-benefits.html",
    "sourceName": "SDM · IBC Madeira",
    "mobility": false,
