@@ -19,6 +19,21 @@
    "register": "https://luma.com/bw560yh6"
   },
   {
+   "id": "upsideup-ai11-26-2027-01-11",
+   "name": "UpSideUp AI11 #26 — Claude, da Anthropic: como tirar mesmo proveito (webinar)",
+   "org": "UpSideUp",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "format": "online",
+   "place": "Online",
+   "lang": "PT",
+   "topics": [
+    "digital"
+   ],
+   "url": "https://www.upsideup.pt/webinar",
+   "register": "https://www.upsideup.pt/webinar"
+  },
+  {
    "id": "neuroenhance-exoenhance-2027-01-14",
    "name": "NeuroEnhance × ExoEnhance — Human Enhancement in the context of work (webinar)",
    "org": "NEUROENHANCE × ExoEnhance · Universität Freiburg",
@@ -80,6 +95,21 @@
    ],
    "url": "https://www.acif-ccim.pt/proximas-acoes-formacao/",
    "register": "https://forms.gle/Y64Ej9DCqUG1W6WL7"
+  },
+  {
+   "id": "upsideup-ai11-27-2027-02-11",
+   "name": "UpSideUp AI11 #27 — A empresa inteligente: como redesenhar processos com IA e agentes (webinar)",
+   "org": "UpSideUp",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "format": "online",
+   "place": "Online",
+   "lang": "PT",
+   "topics": [
+    "digital"
+   ],
+   "url": "https://www.upsideup.pt/webinar",
+   "register": "https://www.upsideup.pt/webinar"
   },
   {
    "id": "acif-relatorio-unico",
