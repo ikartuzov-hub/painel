@@ -1,7 +1,23 @@
 {
  "_about": "Public layer of the SeedWave seminar radar (Notion «📡 Радар семинаров»). All topics, no filter. Internal fields (priority, own registration status, notes) are never exported.",
- "snapshot": "2026-12-20",
+ "snapshot": "2026-12-28",
  "seminars": [
+  {
+   "id": "ide-base-territorial-webinar-2027-01-07",
+   "name": "Webinar de Apresentação do Sistema de Incentivos Base Territorial 2030",
+   "org": "IDE, IP-RAM",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "time": "10:00",
+   "format": "online",
+   "place": "Online (Microsoft Teams)",
+   "lang": "PT",
+   "topics": [
+    "funds"
+   ],
+   "url": "https://ide.madeira.gov.pt/",
+   "register": "https://forms.cloud.microsoft/e/c4g7K4m5QH"
+  },
   {
    "id": "neurofounders-ethics-neurotech-2027-01-11",
    "name": "Neurofounders — The Ethics of Neurotech: Governing the Future of the Brain (webinar)",
